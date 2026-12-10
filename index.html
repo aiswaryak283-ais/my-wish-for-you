@@ -16,7 +16,6 @@ textarea{min-height:120px;resize:vertical}
 button{background:#ff6b81;color:white;border:none;padding:13px 20px;border-radius:25px;font-size:16px;margin-top:12px;cursor:pointer;width:100%}
 .small{background:#fff0f2;color:#ff6b81}
 #linkBox{display:none;background:#fff5f6;padding:12px;border-radius:12px;word-break:break-all;font-size:13px;margin-top:12px}
-.hidden{display:none}
 </style>
 </head>
 <body>
@@ -26,18 +25,18 @@ button{background:#ff6b81;color:white;border:none;padding:13px 20px;border-radiu
 <p id="vMsg"></p>
 <div class="name" id="vFrom"></div>
 <button onclick="confetti()">Send Love 💕</button>
-<button class="small" onclick="showEdit()">✏️ Njan Edit Cheyyatte</button>
+<button class="small" onclick="showEdit()">✏️ Edit Again</button>
 </div>
 
 <div class="card" id="editCard">
 <div class="heart">💌</div>
-<h1>Ninte Wish Ezhuthu!</h1>
-<input id="to" placeholder="Aarkkanu? Eg: My Love / Bestie">
-<textarea id="msg" placeholder="Ninte lines ivide ezhuthu...&#10;Njan ninne..."></textarea>
-<input id="from" placeholder="Ninte Peru? Eg: Chythu">
-<button onclick="makeLink()">✨ Link Undakku</button>
+<h1>Write Your Wishes!</h1>
+<input id="to" placeholder="For whom? Eg: Aish">
+<textarea id="msg" placeholder="Write your wishes here...&#10;Heyy... Happy Christmas 🎄"></textarea>
+<input id="from" placeholder="Your Name? Eg: Arya">
+<button onclick="makeLink()">✨ Create Link</button>
 <div id="linkBox"></div>
-<button id="copyBtn" class="small" style="display:none" onclick="copyLink()">📋 Link Copy Cheyyu</button>
+<button id="copyBtn" class="small" style="display:none" onclick="copyLink()">📋 Copy Link</button>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
@@ -69,7 +68,7 @@ function makeLink(){
   document.getElementById('copyBtn').style.display='block';
   window._link=url;
 }
-function copyLink(){navigator.clipboard.writeText(window._link);alert('Link Copy Aayi! 💖 Ippo avarkku ayachu kodu!')}
+function copyLink(){navigator.clipboard.writeText(window._link);alert('Link Copied! 💖 Now send it!')}
 </script>
 </body>
 </html>
